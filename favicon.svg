@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#14312B"/><stop offset="1" stop-color="#0A0F0E"/></radialGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5EE0C0"/><stop offset="1" stop-color="#2BAE91"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#FFC94A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC94A" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<g transform="translate(256 256) scale(0.86) translate(-256 -270)">
+  <ellipse cx="256" cy="458" rx="128" ry="14" fill="#000" opacity=".28"/>
+  <rect x="114" y="203" width="312" height="250" rx="44" fill="#F6EFD9"/>
+  <path d="M431 236 V410 M437 244 V402" stroke="#D9CDAA" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="312" cy="140" r="78" fill="url(#glow)"/>
+  <path d="M282 206 H334 L341 100 L308 124 L275 100 Z" fill="#FFC94A" stroke="#E09A1E" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="100" y="190" width="312" height="250" rx="44" fill="url(#body)"/>
+  <path d="M142 190 Q100 190 100 234 V396 Q100 440 142 440 Z" fill="#1F8E76" opacity=".55"/>
+  <path d="M152 214 V416" stroke="#fff" stroke-opacity=".18" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="205" cy="224" rx="36" ry="17" fill="#fff" opacity=".24" transform="rotate(-12 205 224)"/>
+  <circle cx="204" cy="296" r="35" fill="#fff"/><circle cx="318" cy="296" r="35" fill="#fff"/>
+  <circle cx="208" cy="300" r="21" fill="#04120E"/><circle cx="322" cy="300" r="21" fill="#04120E"/>
+  <circle cx="200" cy="291" r="7" fill="#fff"/><circle cx="314" cy="291" r="7" fill="#fff"/>
+  <circle cx="160" cy="348" r="19" fill="#FF7A6B" opacity=".85"/><circle cx="362" cy="348" r="19" fill="#FF7A6B" opacity=".85"/>
+  <path d="M234 346 Q261 376 288 346" fill="none" stroke="#04120E" stroke-width="12" stroke-linecap="round"/>
+  <rect x="212" y="392" width="100" height="18" rx="9" fill="#B8F5E4" opacity=".5"/>
+</g>
+</svg>
